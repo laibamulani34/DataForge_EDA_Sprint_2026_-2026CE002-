@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DataForge EDA Sprint 2026
 
 This repository is part of the DataForge EDA Sprint 2026 internship project and focuses on analyzing the Superstore Sales Dataset through data cleaning, exploration, visualization, and reporting.
@@ -25,3 +26,6 @@ The Superstore Sales Dataset contains retail sales transaction data with informa
 ## Purpose
 
 This repository was created for the DataForge EDA Sprint 2026 internship and is used for Exploratory Data Analysis (EDA), data cleaning, Excel analysis, Python analysis, Power BI dashboard development, visualization, and report generation using the Superstore Sales Dataset.
+=======
+# DataForge_EDA_Sprint_2026_-2026CE002-
+>>>>>>> 53567fe4ea65393dadbc5236a7e466e763e0c008
