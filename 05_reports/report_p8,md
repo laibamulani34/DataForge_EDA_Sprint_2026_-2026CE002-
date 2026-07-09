@@ -1,0 +1,9 @@
+# Practical 8 Report
+
+## Q1. What cleaning decision could affect business conclusions?
+
+Filling missing values and removing duplicate records can affect business conclusions. Incorrect handling of missing data may change sales trends, customer analysis, and decision-making. Therefore, data cleaning should be performed carefully.
+
+## Q2. Which engineered feature is most useful and why?
+
+The Year and Month features are the most useful because they help analyze trends over time. They make it easier to compare monthly and yearly performance and support better business decisions.
